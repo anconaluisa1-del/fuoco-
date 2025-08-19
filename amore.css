@@ -1,0 +1,12 @@
+
+.Heart_Love {
+    margin: 0;
+    overflow: hidden;
+    background-color: rgb(200, 27, 27);
+    color: var (--heart-Love);
+    font-family: 'Ti amo';
+    animation: fall 5s linear ;
+    transform: rotate(45deg);
+
+}
+    
